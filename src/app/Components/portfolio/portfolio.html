@@ -1,0 +1,96 @@
+<div class="body w-100 h-100 p-1">
+    <div class="container d-flex justify-content-center align-items-center flex-column">
+        <div class="portfolio-content d-flex justify-content-center align-items-center flex-column mb-3 mt-3">
+            <h1> PORTFOLIO SECTION</h1>
+            <div class="decorated-icon position-relative my-3">
+                <i class="fa-solid fa-star text-white" id="icon-port"></i>
+            </div>
+        </div>
+        <div class="row g-4 p-3">
+            <div class="col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef1 src="./port1.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef1.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef2 src="./port2.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef2.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef3 src="./port3.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef3.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef4 src="./port1.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef4.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef5 src="./port2.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef5.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="port-item">
+                    <img #imgRef6 src="./port3.png" alt="port1" class="w-100 img-fluid">
+                    <div class="overlay d-flex justify-content-center align-items-center">
+                        <div class="overlay-content">
+                            <i class="text-white fa-solid fa-plus fa-6x" (click)="setSrc(imgRef6.src)" data-bs-toggle="modal"data-bs-target="#imageModal"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bootstrap Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body p-0 text-center">
+        <img id="modalImage" [src]="imgSrc" class="img-fluid rounded" alt="popup">
+      </div>
+    </div>
+  </div>
+</div>

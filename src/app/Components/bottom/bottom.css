@@ -1,0 +1,24 @@
+.main-container{
+    background-color: #2C3E50;
+    color: white;
+    padding: 70px;
+}
+.item-avatar{
+    height: 40px;
+    width: 40px;
+    border: 1px solid white;
+    border-radius: 50%;
+    transition: all .7s ease;
+}
+h3{
+    font-size: 28px;
+    font-weight: 500;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.item-avatar:hover{
+    background-color: #1773EA;
+    cursor: pointer;
+}

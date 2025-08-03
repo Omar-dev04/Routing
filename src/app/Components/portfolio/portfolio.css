@@ -1,0 +1,65 @@
+.body{
+    background-color: white;
+}
+.container{
+    min-height: 90vh;
+}
+h1{
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+}
+.portfolio-content h1{
+    color: #2C3E50;
+}
+.decorated-icon{
+    position: relative;
+    display: inline-block;
+    padding: 0px 85px;
+}
+.decorated-icon::after,.decorated-icon::before{
+    content: '';
+    position: absolute;
+    height: 9px;
+    width: 100px;
+    background-color: #2C3E50;
+    top: 50%;
+    transform: translateY(-50%);  
+}
+.decorated-icon::before {
+  left: -22%;
+}
+
+.decorated-icon::after {
+  right: -22%;
+}
+img{
+    border-radius: 15px;
+}
+#icon-port{
+    color: #2C3E50 !important;
+}
+img:hover{
+    cursor: pointer;
+}
+.port-item{
+        position: relative;
+
+}
+.overlay{
+    position: absolute;
+    background-color: rgba(26, 186, 159,.85);
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 15px;
+    transition: all .25s ease-in;
+}
+.overlay:hover{
+    cursor: pointer;
+}
+.overlay:hover{
+    opacity: 1;
+}

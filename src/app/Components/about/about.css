@@ -1,0 +1,34 @@
+.container{
+    min-height: 90vh;
+}
+h1{
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+}
+.decorated-icon{
+    position: relative;
+    display: inline-block;
+    padding: 0px 85px;
+}
+.decorated-icon::after,.decorated-icon::before{
+    content: '';
+    position: absolute;
+    height: 9px;
+    width: 100px;
+    background-color: white;
+    top: 50%;
+    transform: translateY(-50%);  
+}
+.decorated-icon::before {
+  left: -22%;
+}
+
+.decorated-icon::after {
+  right: -22%;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}

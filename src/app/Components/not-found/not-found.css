@@ -1,0 +1,13 @@
+.body{
+    background-color: white;
+}
+.container{
+    min-height: 70vh;
+}
+h1{
+    font-size: 90px;
+}
+h1,h2{
+    color: #2C3E50;
+    font-weight: bold;
+}
